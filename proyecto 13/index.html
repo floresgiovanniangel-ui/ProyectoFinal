@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Do App | Angel Giovanni Reyes Flores - 5 F</title>
+  <link rel="icon" type="image/svg+xml" href="img/icono.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>To Do App</h1>
+    <span class="header__student">Angel Giovanni Reyes Flores | Grupo: 5 F</span>
+  </header>
+
+  <main class="main">
+    <div class="container">
+      <form id="form" class="form">
+        <input
+          type="text"
+          id="input"
+          class="form__input"
+          placeholder="Ingresa una tarea..."
+        />
+        <button type="submit" class="form__button button">
+          <span>Agregar</span>
+        </button>
+      </form>
+
+      <div id="task-list" class="task-list"></div>
+    </div>
+
+    <template id="template">
+      <div class="card__main yellow">
+        <p class="card__text"></p>
+        <div class="task__icons-group">
+          <button type="button" class="task-action-btn undo-icon none" title="Deshacer tarea" aria-label="Deshacer">
+            ↺
+          </button>
+          <button type="button" class="task-action-btn task-check-icon block" title="Completar tarea" aria-label="Completar">
+            ✓
+          </button>
+          <button type="button" class="task-action-btn task-trash-icon block" title="Eliminar tarea" aria-label="Eliminar">
+            🗑
+          </button>
+        </div>
+      </div>
+    </template>
+  </main>
+
+  <footer class="footer">
+    <p>Angel Giovanni Reyes Flores — Grupo 5 F | CBTis No. 16 — Implementa Aplicaciones Web</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
